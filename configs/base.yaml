@@ -1,0 +1,21 @@
+experiment_name: "weather_forecast"
+run_name: "smoke_ridge"
+
+tracking:
+  uri: "sqlite:///mlflow.db"
+
+data:
+  freq: "H"
+  n_days: 120
+  target_col: "temp"
+
+features:
+  max_lag: 48
+  horizon: 24
+
+model:
+  type: "ridge"
+  alpha: 1.0
+
+split:
+  train_frac: 0.8

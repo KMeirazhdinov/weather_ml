@@ -1,0 +1,10 @@
+pyproject.toml
+src/weather_ml/__init__.py
+src/weather_ml/config.py
+src/weather_ml/paths.py
+src/weather_ml/train_smoke.py
+src/weather_ml.egg-info/PKG-INFO
+src/weather_ml.egg-info/SOURCES.txt
+src/weather_ml.egg-info/dependency_links.txt
+src/weather_ml.egg-info/top_level.txt
+tests/test_smoke.py
